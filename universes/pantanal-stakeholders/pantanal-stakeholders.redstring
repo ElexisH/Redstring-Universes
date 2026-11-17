@@ -250,7 +250,7 @@
   "metadata": {
     "version": "4.1.0",
     "created": "2026-11-17T18:38:04.182Z",
-    "modified": "2026-11-17T18:40:01.640Z",
+    "modified": "2026-11-17T18:40:53.151Z",
     "universeSlug": "pantanal-stakeholders",
     "title": "Pantanal Stakeholders",
     "description": "",
@@ -322,7 +322,7 @@
         "redstring:createdAt": "2026-11-17T18:38:02.902Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": false,
-          "redstring:lastViewed": "2026-11-17T18:40:01.639Z"
+          "redstring:lastViewed": "2026-11-17T18:40:53.150Z"
         },
         "redstring:abstractionChains": {},
         "redstring:agentConfig": null,
@@ -369,7 +369,7 @@
         "redstring:createdAt": "2026-11-17T18:38:31.034Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-11-17T18:40:01.639Z"
+          "redstring:lastViewed": "2026-11-17T18:40:53.150Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -397,6 +397,60 @@
             "@id": "urn:redstring:id:base-thing-prototype"
           }
         ]
+      },
+      "65fc5420-1743-4689-883b-bccb159f2a3e": {
+        "@type": [
+          "redstring:Prototype",
+          "rdfs:Class",
+          "schema:Thing",
+          "skos:Concept"
+        ],
+        "@id": "urn:uuid:65fc5420-1743-4689-883b-bccb159f2a3e",
+        "rdfs:label": "Oncafari",
+        "rdfs:comment": "",
+        "skos:prefLabel": "Oncafari",
+        "skos:inScheme": {
+          "@id": "urn:redstring:scheme"
+        },
+        "name": "Oncafari",
+        "description": "",
+        "rdfs:seeAlso": [],
+        "rdfs:isDefinedBy": {
+          "@id": "https://redstring.io"
+        },
+        "rdfs:subClassOf": {
+          "@id": "urn:redstring:id:base-thing-prototype"
+        },
+        "owl:equivalentClass": [],
+        "redstring:spatialContext": {
+          "redstring:xCoordinate": 0,
+          "redstring:yCoordinate": 0,
+          "redstring:spatialScale": 1
+        },
+        "redstring:visualProperties": {
+          "redstring:cognitiveColor": "#8B0000"
+        },
+        "redstring:definitionGraphIds": [],
+        "redstring:typeNodeId": "base-thing-prototype",
+        "redstring:citations": [],
+        "redstring:createdAt": "2026-11-17T18:40:37.986Z",
+        "redstring:cognitiveProperties": {
+          "redstring:bookmarked": true,
+          "redstring:lastViewed": "2026-11-17T18:40:53.150Z"
+        },
+        "redstring:abstractionChains": {
+          "Generalization Axis": [
+            "65fc5420-1743-4689-883b-bccb159f2a3e",
+            "base-thing-prototype"
+          ]
+        },
+        "redstring:agentConfig": null,
+        "redstring:semanticMetadata": null,
+        "skos:broader": [
+          {
+            "@id": "urn:redstring:id:base-thing-prototype"
+          }
+        ]
       }
     }
   },
@@ -414,14 +468,16 @@
         "redstring:definingNodeIds": [
           "f45cc5d8-ef66-46f5-8c87-06f960630c0b"
         ],
-        "redstring:edgeIds": [],
+        "redstring:edgeIds": [
+          "be4fbee0-9042-4a41-b22f-570c469b1679"
+        ],
         "redstring:directed": false,
         "redstring:color": "#8B0000",
         "redstring:panOffset": {
-          "x": -22059.62098631788,
-          "y": -22306.770102741157
+          "x": -18076.271903628,
+          "y": -18250.79229399575
         },
-        "redstring:zoomLevel": 0.4574851723489116,
+        "redstring:zoomLevel": 0.37677849860772367,
         "redstring:instances": {
           "3f370641-f177-4e00-a170-b011418236f7": {
             "@type": "redstring:Instance",
@@ -443,6 +499,27 @@
             "redstring:prototypeId": "f45cc5d8-ef66-46f5-8c87-06f960630c0b",
             "redstring:isGroupAnchor": false,
             "redstring:anchorForGroupId": null
+          },
+          "48e267b2-5d11-423b-9da8-7ba2eee3868c": {
+            "@type": "redstring:Instance",
+            "@id": "urn:uuid:48e267b2-5d11-423b-9da8-7ba2eee3868c",
+            "rdf:type": {
+              "@id": "urn:uuid:65fc5420-1743-4689-883b-bccb159f2a3e"
+            },
+            "rdfs:label": null,
+            "rdfs:comment": null,
+            "redstring:containedIn": {
+              "@id": "urn:uuid:4c9db05f-c2b3-4522-a84b-0964677faf80"
+            },
+            "redstring:spatialContext": {
+              "redstring:xCoordinate": -207.25370391261822,
+              "redstring:yCoordinate": -1148.7846772688863,
+              "redstring:spatialScale": 1
+            },
+            "redstring:visualProperties": {},
+            "redstring:prototypeId": "65fc5420-1743-4689-883b-bccb159f2a3e",
+            "redstring:isGroupAnchor": false,
+            "redstring:anchorForGroupId": null
           }
         },
         "redstring:groups": {},
@@ -450,7 +527,46 @@
           "redstring:expanded": true,
           "redstring:activeInContext": true
         },
-        "redstring:edges": {}
+        "redstring:edges": {
+          "be4fbee0-9042-4a41-b22f-570c469b1679": {
+            "id": "be4fbee0-9042-4a41-b22f-570c469b1679",
+            "sourceId": "48e267b2-5d11-423b-9da8-7ba2eee3868c",
+            "destinationId": "3f370641-f177-4e00-a170-b011418236f7",
+            "typeNodeId": "base-connection-prototype",
+            "directionality": {
+              "arrowsToward": []
+            },
+            "rdfStatements": [
+              {
+                "@type": "Statement",
+                "subject": {
+                  "@id": "urn:uuid:65fc5420-1743-4689-883b-bccb159f2a3e"
+                },
+                "predicate": {
+                  "@id": "urn:redstring:id:base-connection-prototype"
+                },
+                "object": {
+                  "@id": "urn:uuid:f45cc5d8-ef66-46f5-8c87-06f960630c0b"
+                }
+              },
+              {
+                "@type": "Statement",
+                "subject": {
+                  "@id": "urn:uuid:f45cc5d8-ef66-46f5-8c87-06f960630c0b"
+                },
+                "predicate": {
+                  "@id": "urn:redstring:id:base-connection-prototype"
+                },
+                "object": {
+                  "@id": "urn:uuid:65fc5420-1743-4689-883b-bccb159f2a3e"
+                }
+              }
+            ],
+            "sourcePrototypeId": "65fc5420-1743-4689-883b-bccb159f2a3e",
+            "destinationPrototypeId": "f45cc5d8-ef66-46f5-8c87-06f960630c0b",
+            "predicatePrototypeId": "base-connection-prototype"
+          }
+        }
       },
       "ab9876cf-93a4-480f-9967-865b7400b053": {
         "@type": "redstring:SpatialGraph",
@@ -471,7 +587,7 @@
         "redstring:instances": {},
         "redstring:groups": {},
         "redstring:visualProperties": {
-          "redstring:expanded": true,
+          "redstring:expanded": false,
           "redstring:activeInContext": false
         },
         "redstring:edges": {}
@@ -495,7 +611,7 @@
         "redstring:instances": {},
         "redstring:groups": {},
         "redstring:visualProperties": {
-          "redstring:expanded": true,
+          "redstring:expanded": false,
           "redstring:activeInContext": false
         },
         "redstring:edges": {}
@@ -517,16 +633,12 @@
   "userInterface": {
     "@type": "redstring:UserInterfaceState",
     "redstring:openGraphIds": [
-      "4c9db05f-c2b3-4522-a84b-0964677faf80",
-      "6621b82a-eb25-4a79-a20d-e8d547587194",
-      "ab9876cf-93a4-480f-9967-865b7400b053"
+      "4c9db05f-c2b3-4522-a84b-0964677faf80"
     ],
     "redstring:activeGraphId": "4c9db05f-c2b3-4522-a84b-0964677faf80",
     "redstring:activeDefinitionNodeId": "f45cc5d8-ef66-46f5-8c87-06f960630c0b",
     "redstring:expandedGraphIds": [
-      "4c9db05f-c2b3-4522-a84b-0964677faf80",
-      "ab9876cf-93a4-480f-9967-865b7400b053",
-      "6621b82a-eb25-4a79-a20d-e8d547587194"
+      "4c9db05f-c2b3-4522-a84b-0964677faf80"
     ],
     "redstring:rightPanelTabs": [
       {
@@ -535,7 +647,8 @@
       }
     ],
     "redstring:savedNodeIds": [
-      "f45cc5d8-ef66-46f5-8c87-06f960630c0b"
+      "f45cc5d8-ef66-46f5-8c87-06f960630c0b",
+      "65fc5420-1743-4689-883b-bccb159f2a3e"
     ],
     "redstring:savedGraphIds": [],
     "redstring:showConnectionNames": true,
@@ -551,22 +664,28 @@
           "y": -412.70000000001164,
           "scale": 1,
           "prototypeId": "f45cc5d8-ef66-46f5-8c87-06f960630c0b"
+        },
+        "48e267b2-5d11-423b-9da8-7ba2eee3868c": {
+          "x": -207.25370391261822,
+          "y": -1148.7846772688863,
+          "scale": 1,
+          "prototypeId": "65fc5420-1743-4689-883b-bccb159f2a3e"
         }
       },
       "metadata": {
-        "nodeCount": 1,
-        "edgeCount": 0,
+        "nodeCount": 2,
+        "edgeCount": 1,
         "boundingBox": {
           "minX": -391.23746674058054,
-          "minY": -412.70000000001164,
-          "maxX": -391.23746674058054,
+          "minY": -1148.7846772688863,
+          "maxX": -207.25370391261822,
           "maxY": -412.70000000001164
         },
         "centroid": {
-          "x": -391.23746674058054,
-          "y": -412.70000000001164
+          "x": -299.2455853265994,
+          "y": -780.742338634449
         },
-        "computedAt": 1794940801639,
+        "computedAt": 1794940853150,
         "truncated": false
       }
     },
@@ -577,7 +696,7 @@
         "edgeCount": 0,
         "boundingBox": null,
         "centroid": null,
-        "computedAt": 1794940801639,
+        "computedAt": 1794940853150,
         "truncated": false
       }
     },
@@ -588,7 +707,7 @@
         "edgeCount": 0,
         "boundingBox": null,
         "centroid": null,
-        "computedAt": 1794940801639,
+        "computedAt": 1794940853150,
         "truncated": false
       }
     }
@@ -598,21 +717,35 @@
       "id": "4c9db05f-c2b3-4522-a84b-0964677faf80",
       "name": "Pantanal Stakeholders",
       "description": "",
-      "nodeCount": 1,
-      "edgeCount": 0,
-      "density": 0,
-      "quality": "single",
-      "score": 10,
+      "nodeCount": 2,
+      "edgeCount": 1,
+      "density": 0.5,
+      "quality": "dense",
+      "score": 44,
       "nodes": [
         {
           "id": "3f370641-f177-4e00-a170-b011418236f7",
           "prototypeId": "f45cc5d8-ef66-46f5-8c87-06f960630c0b",
           "name": "Pantanal Stakeholders"
+        },
+        {
+          "id": "48e267b2-5d11-423b-9da8-7ba2eee3868c",
+          "prototypeId": "65fc5420-1743-4689-883b-bccb159f2a3e",
+          "name": "Oncafari"
         }
       ],
-      "edges": [],
-      "text": "Graph: Pantanal Stakeholders (4c9db05f-c2b3-4522-a84b-0964677faf80)\nNodes (1 total):\n- Pantanal Stakeholders [3f370641-f177-4e00-a170-b011418236f7]\n\nEdges (0 total):",
-      "computedAt": 1794940801639
+      "edges": [
+        {
+          "id": "be4fbee0-9042-4a41-b22f-570c469b1679",
+          "from": "48e267b2-5d11-423b-9da8-7ba2eee3868c",
+          "to": "3f370641-f177-4e00-a170-b011418236f7",
+          "type": "base-connection-prototype",
+          "sourceLabel": "Oncafari",
+          "targetLabel": "Pantanal Stakeholders"
+        }
+      ],
+      "text": "Graph: Pantanal Stakeholders (4c9db05f-c2b3-4522-a84b-0964677faf80)\nNodes (2 total):\n- Pantanal Stakeholders [3f370641-f177-4e00-a170-b011418236f7]\n- Oncafari [48e267b2-5d11-423b-9da8-7ba2eee3868c]\n\nEdges (1 total):\n- Oncafari → Pantanal Stakeholders (base-connection-prototype)",
+      "computedAt": 1794940853150
     },
     "ab9876cf-93a4-480f-9967-865b7400b053": {
       "id": "ab9876cf-93a4-480f-9967-865b7400b053",
@@ -626,7 +759,7 @@
       "nodes": [],
       "edges": [],
       "text": "Graph: Thing (ab9876cf-93a4-480f-9967-865b7400b053)\nNodes (0 total):\n\nEdges (0 total):",
-      "computedAt": 1794940801639
+      "computedAt": 1794940853150
     },
     "6621b82a-eb25-4a79-a20d-e8d547587194": {
       "id": "6621b82a-eb25-4a79-a20d-e8d547587194",
@@ -640,7 +773,7 @@
       "nodes": [],
       "edges": [],
       "text": "Graph: Pantanal Stakeholders (6621b82a-eb25-4a79-a20d-e8d547587194)\nNodes (0 total):\n\nEdges (0 total):",
-      "computedAt": 1794940801639
+      "computedAt": 1794940853150
     }
   },
   "edgePrototypes": {
