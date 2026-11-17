@@ -250,7 +250,7 @@
   "metadata": {
     "version": "4.1.0",
     "created": "2026-11-17T18:38:04.182Z",
-    "modified": "2026-11-17T18:43:10.735Z",
+    "modified": "2026-11-17T18:43:11.899Z",
     "universeSlug": "pantanal-stakeholders",
     "title": "Pantanal Stakeholders",
     "description": "",
@@ -322,7 +322,7 @@
         "redstring:createdAt": "2026-11-17T18:38:02.902Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": false,
-          "redstring:lastViewed": "2026-11-17T18:43:10.734Z"
+          "redstring:lastViewed": "2026-11-17T18:43:11.899Z"
         },
         "redstring:abstractionChains": {},
         "redstring:agentConfig": null,
@@ -369,7 +369,7 @@
         "redstring:createdAt": "2026-11-17T18:38:31.034Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-11-17T18:43:10.734Z"
+          "redstring:lastViewed": "2026-11-17T18:43:11.899Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -436,7 +436,7 @@
         "redstring:createdAt": "2026-11-17T18:40:37.986Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-11-17T18:43:10.734Z"
+          "redstring:lastViewed": "2026-11-17T18:43:11.899Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -488,7 +488,7 @@
         "redstring:createdAt": "2026-11-17T18:41:07.192Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-11-17T18:43:10.734Z"
+          "redstring:lastViewed": "2026-11-17T18:43:11.899Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -542,7 +542,7 @@
         "redstring:createdAt": "2026-11-17T18:41:32.952Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-11-17T18:43:10.734Z"
+          "redstring:lastViewed": "2026-11-17T18:43:11.899Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -596,7 +596,7 @@
         "redstring:createdAt": "2026-11-17T18:42:21.735Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-11-17T18:43:10.734Z"
+          "redstring:lastViewed": "2026-11-17T18:43:11.899Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -650,7 +650,7 @@
         "redstring:createdAt": "2026-11-17T18:42:47.101Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-11-17T18:43:10.734Z"
+          "redstring:lastViewed": "2026-11-17T18:43:11.899Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -702,7 +702,7 @@
         "redstring:createdAt": "2026-11-17T18:42:55.205Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-11-17T18:43:10.734Z"
+          "redstring:lastViewed": "2026-11-17T18:43:11.899Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -1022,7 +1022,7 @@
           "x": -236.95443473172688,
           "y": -1083.8178076567347
         },
-        "computedAt": 1794940990734,
+        "computedAt": 1794940991899,
         "truncated": false
       }
     },
@@ -1033,7 +1033,7 @@
         "edgeCount": 0,
         "boundingBox": null,
         "centroid": null,
-        "computedAt": 1794940990734,
+        "computedAt": 1794940991899,
         "truncated": false
       }
     },
@@ -1044,7 +1044,7 @@
         "edgeCount": 0,
         "boundingBox": null,
         "centroid": null,
-        "computedAt": 1794940990734,
+        "computedAt": 1794940991899,
         "truncated": false
       }
     }
@@ -1108,7 +1108,7 @@
         }
       ],
       "text": "Graph: Pantanal Stakeholders (4c9db05f-c2b3-4522-a84b-0964677faf80)\nNodes (4 total):\n- Oncafari [48e267b2-5d11-423b-9da8-7ba2eee3868c]\n- Instituto Arara Azul [81b6dedd-1930-42fc-b524-df5b00e2fa90]\n- SOS Pantanal [ed5e7b7b-d78f-47f9-a11d-ceee216748c6]\n- Cabeceiras do Pantanal [79d419b3-d14c-4a2c-b8dc-d8203f2f293c]\n\nEdges (3 total):\n- Instituto Arara Azul → Oncafari (base-connection-prototype)\n- SOS Pantanal → Oncafari (base-connection-prototype)\n- Oncafari → Cabeceiras do Pantanal (base-connection-prototype)",
-      "computedAt": 1794940990734
+      "computedAt": 1794940991899
     },
     "ab9876cf-93a4-480f-9967-865b7400b053": {
       "id": "ab9876cf-93a4-480f-9967-865b7400b053",
@@ -1122,7 +1122,7 @@
       "nodes": [],
       "edges": [],
       "text": "Graph: Thing (ab9876cf-93a4-480f-9967-865b7400b053)\nNodes (0 total):\n\nEdges (0 total):",
-      "computedAt": 1794940990734
+      "computedAt": 1794940991899
     },
     "6621b82a-eb25-4a79-a20d-e8d547587194": {
       "id": "6621b82a-eb25-4a79-a20d-e8d547587194",
@@ -1136,7 +1136,7 @@
       "nodes": [],
       "edges": [],
       "text": "Graph: Pantanal Stakeholders (6621b82a-eb25-4a79-a20d-e8d547587194)\nNodes (0 total):\n\nEdges (0 total):",
-      "computedAt": 1794940990734
+      "computedAt": 1794940991899
     }
   },
   "edgePrototypes": {
