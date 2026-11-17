@@ -250,7 +250,7 @@
   "metadata": {
     "version": "4.1.0",
     "created": "2026-11-17T18:38:04.182Z",
-    "modified": "2026-11-17T18:56:46.303Z",
+    "modified": "2026-11-17T18:57:27.463Z",
     "universeSlug": "pantanal-stakeholders",
     "title": "Pantanal Stakeholders",
     "description": "",
@@ -322,7 +322,7 @@
         "redstring:createdAt": "2026-11-17T18:38:02.902Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": false,
-          "redstring:lastViewed": "2026-11-17T18:56:46.302Z"
+          "redstring:lastViewed": "2026-11-17T18:57:27.461Z"
         },
         "redstring:abstractionChains": {},
         "redstring:agentConfig": null,
@@ -369,7 +369,7 @@
         "redstring:createdAt": "2026-11-17T18:38:31.034Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-11-17T18:56:46.302Z"
+          "redstring:lastViewed": "2026-11-17T18:57:27.461Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -440,7 +440,7 @@
         "redstring:createdAt": "2026-11-17T18:40:37.986Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-11-17T18:56:46.302Z"
+          "redstring:lastViewed": "2026-11-17T18:57:27.461Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -505,7 +505,7 @@
         "redstring:createdAt": "2026-11-17T18:41:07.192Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-11-17T18:56:46.302Z"
+          "redstring:lastViewed": "2026-11-17T18:57:27.461Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -559,7 +559,7 @@
         "redstring:createdAt": "2026-11-17T18:41:32.952Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-11-17T18:56:46.302Z"
+          "redstring:lastViewed": "2026-11-17T18:57:27.461Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -613,7 +613,7 @@
         "redstring:createdAt": "2026-11-17T18:42:21.735Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-11-17T18:56:46.302Z"
+          "redstring:lastViewed": "2026-11-17T18:57:27.461Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -669,7 +669,7 @@
         "redstring:createdAt": "2026-11-17T18:42:47.101Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-11-17T18:56:46.302Z"
+          "redstring:lastViewed": "2026-11-17T18:57:27.461Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -734,7 +734,7 @@
         "redstring:createdAt": "2026-11-17T18:42:55.205Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-11-17T18:56:46.302Z"
+          "redstring:lastViewed": "2026-11-17T18:57:27.461Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -788,7 +788,7 @@
         "redstring:createdAt": "2026-11-17T18:43:36.318Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-11-17T18:56:46.302Z"
+          "redstring:lastViewed": "2026-11-17T18:57:27.461Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -842,7 +842,7 @@
         "redstring:createdAt": "2026-11-17T18:44:01.451Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-11-17T18:56:46.302Z"
+          "redstring:lastViewed": "2026-11-17T18:57:27.461Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -900,7 +900,7 @@
         "redstring:createdAt": "2026-11-17T18:44:20.867Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-11-17T18:56:46.302Z"
+          "redstring:lastViewed": "2026-11-17T18:57:27.461Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -967,7 +967,7 @@
         "redstring:createdAt": "2026-11-17T18:44:59.084Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-11-17T18:56:46.302Z"
+          "redstring:lastViewed": "2026-11-17T18:57:27.461Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -1021,7 +1021,7 @@
         "redstring:createdAt": "2026-11-17T18:46:31.284Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-11-17T18:56:46.302Z"
+          "redstring:lastViewed": "2026-11-17T18:57:27.461Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -1077,7 +1077,7 @@
         "redstring:createdAt": "2026-11-17T18:47:19.400Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-11-17T18:56:46.302Z"
+          "redstring:lastViewed": "2026-11-17T18:57:27.461Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -1144,7 +1144,7 @@
         "redstring:createdAt": "2026-11-17T18:50:06.549Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-11-17T18:56:46.302Z"
+          "redstring:lastViewed": "2026-11-17T18:57:27.461Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -1198,7 +1198,7 @@
         "redstring:createdAt": "2026-11-17T18:50:31.999Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-11-17T18:56:46.302Z"
+          "redstring:lastViewed": "2026-11-17T18:57:27.461Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -1252,7 +1252,7 @@
         "redstring:createdAt": "2026-11-17T18:50:50.333Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-11-17T18:56:46.302Z"
+          "redstring:lastViewed": "2026-11-17T18:57:27.461Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -1304,7 +1304,7 @@
         "redstring:createdAt": "2026-11-17T18:55:09.069Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-11-17T18:56:46.302Z"
+          "redstring:lastViewed": "2026-11-17T18:57:27.461Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -1349,15 +1349,17 @@
           "3a185066-82f7-429a-9179-10fa0233e190",
           "b3d33d47-87e4-4fa9-9597-103e67e61c72",
           "bb28b4e6-3a37-4433-a041-262181a65a3a",
-          "f9671a9a-e4c1-4ea3-a14a-778210d7ba27"
+          "f9671a9a-e4c1-4ea3-a14a-778210d7ba27",
+          "f30e801a-6312-4f52-a680-f5b2088048c0",
+          "368522c4-67da-4f17-8d3c-cfd3a7ebe08b"
         ],
         "redstring:directed": false,
         "redstring:color": "#8B0000",
         "redstring:panOffset": {
-          "x": -12803.216726084303,
-          "y": -13035.32469135803
+          "x": -10982.107791385233,
+          "y": -11026.903878693269
         },
-        "redstring:zoomLevel": 0.26872427983539093,
+        "redstring:zoomLevel": 0.22861600731067436,
         "redstring:instances": {
           "81b6dedd-1930-42fc-b524-df5b00e2fa90": {
             "@type": "redstring:Instance",
@@ -1602,8 +1604,8 @@
               "@id": "urn:uuid:4c9db05f-c2b3-4522-a84b-0964677faf80"
             },
             "redstring:spatialContext": {
-              "redstring:xCoordinate": 716,
-              "redstring:yCoordinate": -858,
+              "redstring:xCoordinate": 666.0150119463797,
+              "redstring:yCoordinate": -862.5667584837574,
               "redstring:spatialScale": 1
             },
             "redstring:visualProperties": {},
@@ -2025,6 +2027,82 @@
             "sourcePrototypeId": "65fc5420-1743-4689-883b-bccb159f2a3e",
             "destinationPrototypeId": "1d9ed7e2-0d6d-4e28-93f6-ac52277819ea",
             "predicatePrototypeId": null
+          },
+          "f30e801a-6312-4f52-a680-f5b2088048c0": {
+            "id": "f30e801a-6312-4f52-a680-f5b2088048c0",
+            "sourceId": "dc725af6-f0d8-4408-8921-736e124704c7",
+            "destinationId": "9ba9e148-6aaa-4233-b03c-23404c06e7e6",
+            "typeNodeId": "base-connection-prototype",
+            "directionality": {
+              "arrowsToward": []
+            },
+            "rdfStatements": [
+              {
+                "@type": "Statement",
+                "subject": {
+                  "@id": "urn:uuid:65fc5420-1743-4689-883b-bccb159f2a3e"
+                },
+                "predicate": {
+                  "@id": "urn:redstring:id:base-connection-prototype"
+                },
+                "object": {
+                  "@id": "urn:uuid:e859ea3d-67ea-4b43-b6cc-ec851c964ace"
+                }
+              },
+              {
+                "@type": "Statement",
+                "subject": {
+                  "@id": "urn:uuid:e859ea3d-67ea-4b43-b6cc-ec851c964ace"
+                },
+                "predicate": {
+                  "@id": "urn:redstring:id:base-connection-prototype"
+                },
+                "object": {
+                  "@id": "urn:uuid:65fc5420-1743-4689-883b-bccb159f2a3e"
+                }
+              }
+            ],
+            "sourcePrototypeId": "65fc5420-1743-4689-883b-bccb159f2a3e",
+            "destinationPrototypeId": "e859ea3d-67ea-4b43-b6cc-ec851c964ace",
+            "predicatePrototypeId": "base-connection-prototype"
+          },
+          "368522c4-67da-4f17-8d3c-cfd3a7ebe08b": {
+            "id": "368522c4-67da-4f17-8d3c-cfd3a7ebe08b",
+            "sourceId": "dc725af6-f0d8-4408-8921-736e124704c7",
+            "destinationId": "736dcaa2-d784-459d-8401-51a1b3cee242",
+            "typeNodeId": "base-connection-prototype",
+            "directionality": {
+              "arrowsToward": []
+            },
+            "rdfStatements": [
+              {
+                "@type": "Statement",
+                "subject": {
+                  "@id": "urn:uuid:65fc5420-1743-4689-883b-bccb159f2a3e"
+                },
+                "predicate": {
+                  "@id": "urn:redstring:id:base-connection-prototype"
+                },
+                "object": {
+                  "@id": "urn:uuid:0f3c7c05-b48c-4c78-8bb8-c34783bdc454"
+                }
+              },
+              {
+                "@type": "Statement",
+                "subject": {
+                  "@id": "urn:uuid:0f3c7c05-b48c-4c78-8bb8-c34783bdc454"
+                },
+                "predicate": {
+                  "@id": "urn:redstring:id:base-connection-prototype"
+                },
+                "object": {
+                  "@id": "urn:uuid:65fc5420-1743-4689-883b-bccb159f2a3e"
+                }
+              }
+            ],
+            "sourcePrototypeId": "65fc5420-1743-4689-883b-bccb159f2a3e",
+            "destinationPrototypeId": "0f3c7c05-b48c-4c78-8bb8-c34783bdc454",
+            "predicatePrototypeId": "base-connection-prototype"
           }
         }
       },
@@ -2281,15 +2359,15 @@
           "prototypeId": "35714426-f29d-4a2b-ba80-7fe1241bba42"
         },
         "dc725af6-f0d8-4408-8921-736e124704c7": {
-          "x": 716,
-          "y": -858,
+          "x": 666.0150119463797,
+          "y": -862.5667584837574,
           "scale": 1,
           "prototypeId": "65fc5420-1743-4689-883b-bccb159f2a3e"
         }
       },
       "metadata": {
         "nodeCount": 12,
-        "edgeCount": 13,
+        "edgeCount": 15,
         "boundingBox": {
           "minX": -1453,
           "minY": -1145,
@@ -2297,10 +2375,10 @@
           "maxY": 1145
         },
         "centroid": {
-          "x": -113.83333333333333,
-          "y": -5.333333333333333
+          "x": -117.99874900446837,
+          "y": -5.71389654031312
         },
-        "computedAt": 1794941806302,
+        "computedAt": 1794941847461,
         "truncated": false
       }
     },
@@ -2311,7 +2389,7 @@
         "edgeCount": 0,
         "boundingBox": null,
         "centroid": null,
-        "computedAt": 1794941806302,
+        "computedAt": 1794941847461,
         "truncated": false
       }
     },
@@ -2322,7 +2400,7 @@
         "edgeCount": 0,
         "boundingBox": null,
         "centroid": null,
-        "computedAt": 1794941806302,
+        "computedAt": 1794941847461,
         "truncated": false
       }
     },
@@ -2333,7 +2411,7 @@
         "edgeCount": 0,
         "boundingBox": null,
         "centroid": null,
-        "computedAt": 1794941806302,
+        "computedAt": 1794941847461,
         "truncated": false
       }
     },
@@ -2344,7 +2422,7 @@
         "edgeCount": 0,
         "boundingBox": null,
         "centroid": null,
-        "computedAt": 1794941806302,
+        "computedAt": 1794941847461,
         "truncated": false
       }
     }
@@ -2355,10 +2433,10 @@
       "name": "Pantanal Stakeholders",
       "description": "",
       "nodeCount": 12,
-      "edgeCount": 13,
-      "density": 0.098,
+      "edgeCount": 15,
+      "density": 0.114,
       "quality": "sparse",
-      "score": 32,
+      "score": 33,
       "nodes": [
         {
           "id": "81b6dedd-1930-42fc-b524-df5b00e2fa90",
@@ -2525,10 +2603,26 @@
           "type": "base-connection-prototype",
           "sourceLabel": "Oncafari",
           "targetLabel": "SOS Pantanal"
+        },
+        {
+          "id": "f30e801a-6312-4f52-a680-f5b2088048c0",
+          "from": "dc725af6-f0d8-4408-8921-736e124704c7",
+          "to": "9ba9e148-6aaa-4233-b03c-23404c06e7e6",
+          "type": "base-connection-prototype",
+          "sourceLabel": "Oncafari",
+          "targetLabel": "I am a Friend of Fauna Movement"
+        },
+        {
+          "id": "368522c4-67da-4f17-8d3c-cfd3a7ebe08b",
+          "from": "dc725af6-f0d8-4408-8921-736e124704c7",
+          "to": "736dcaa2-d784-459d-8401-51a1b3cee242",
+          "type": "base-connection-prototype",
+          "sourceLabel": "Oncafari",
+          "targetLabel": "Observatorio Rodovias Seguras Para Todos"
         }
       ],
-      "text": "Graph: Pantanal Stakeholders (4c9db05f-c2b3-4522-a84b-0964677faf80)\nNodes (12 total):\n- Instituto Arara Azul [81b6dedd-1930-42fc-b524-df5b00e2fa90]\n- SOS Pantanal [ed5e7b7b-d78f-47f9-a11d-ceee216748c6]\n- Cabeceiras do Pantanal [79d419b3-d14c-4a2c-b8dc-d8203f2f293c]\n- I am a Friend of Fauna Movement [9ba9e148-6aaa-4233-b03c-23404c06e7e6]\n- Adopt My Nest Project [28eafdd9-f801-4513-8261-1f8afbad1971]\n- Water For The Pantanal [70c6b490-9611-4fa6-871c-b6ecf4417ae0]\n- Observatorio Rodovias Seguras Para Todos [736dcaa2-d784-459d-8401-51a1b3cee242]\n- Initiative 20x20 [13b09e58-6910-4828-b5c4-e6a417f7b39b]\n- Idea Wild [c5c122a5-209d-460a-b9e4-f1c669526d60]\n- The Giant Otter Project [43708c00-db54-4f2b-9d05-f6019de44869]\n- WWF [5882f4d8-1b84-4af9-ab02-2be60c6ff852]\n- Oncafari [dc725af6-f0d8-4408-8921-736e124704c7]\n\nEdges (13 total):\n- Cabeceiras do Pantanal → SOS Pantanal (base-connection-prototype)\n- I am a Friend of Fauna Movement → SOS Pantanal (base-connection-prototype)\n- Adopt My Nest Project → Instituto Arara Azul (base-connection-prototype)\n- Water For The Pantanal → Instituto Arara Azul (base-connection-prototype)\n- Observatorio Rodovias Seguras Para Todos → SOS Pantanal (base-connection-prototype)\n- Water For The Pantanal → SOS Pantanal (base-connection-prototype)\n- Cabeceiras do Pantanal → Instituto Arara Azul (base-connection-prototype)\n- Observatorio Rodovias Seguras Para Todos → Cabeceiras do Pantanal (base-connection-prototype)\n- Initiative 20x20 → Cabeceiras do Pantanal (base-connection-prototype)\n- Idea Wild → The Giant Otter Project (base-connection-prototype)\n- WWF → Oncafari (base-connection-prototype)\n- Oncafari → Cabeceiras do Pantanal (base-connection-prototype)\n- Oncafari → SOS Pantanal (base-connection-prototype)",
-      "computedAt": 1794941806302
+      "text": "Graph: Pantanal Stakeholders (4c9db05f-c2b3-4522-a84b-0964677faf80)\nNodes (12 total):\n- Instituto Arara Azul [81b6dedd-1930-42fc-b524-df5b00e2fa90]\n- SOS Pantanal [ed5e7b7b-d78f-47f9-a11d-ceee216748c6]\n- Cabeceiras do Pantanal [79d419b3-d14c-4a2c-b8dc-d8203f2f293c]\n- I am a Friend of Fauna Movement [9ba9e148-6aaa-4233-b03c-23404c06e7e6]\n- Adopt My Nest Project [28eafdd9-f801-4513-8261-1f8afbad1971]\n- Water For The Pantanal [70c6b490-9611-4fa6-871c-b6ecf4417ae0]\n- Observatorio Rodovias Seguras Para Todos [736dcaa2-d784-459d-8401-51a1b3cee242]\n- Initiative 20x20 [13b09e58-6910-4828-b5c4-e6a417f7b39b]\n- Idea Wild [c5c122a5-209d-460a-b9e4-f1c669526d60]\n- The Giant Otter Project [43708c00-db54-4f2b-9d05-f6019de44869]\n- WWF [5882f4d8-1b84-4af9-ab02-2be60c6ff852]\n- Oncafari [dc725af6-f0d8-4408-8921-736e124704c7]\n\nEdges (15 total):\n- Cabeceiras do Pantanal → SOS Pantanal (base-connection-prototype)\n- I am a Friend of Fauna Movement → SOS Pantanal (base-connection-prototype)\n- Adopt My Nest Project → Instituto Arara Azul (base-connection-prototype)\n- Water For The Pantanal → Instituto Arara Azul (base-connection-prototype)\n- Observatorio Rodovias Seguras Para Todos → SOS Pantanal (base-connection-prototype)\n- Water For The Pantanal → SOS Pantanal (base-connection-prototype)\n- Cabeceiras do Pantanal → Instituto Arara Azul (base-connection-prototype)\n- Observatorio Rodovias Seguras Para Todos → Cabeceiras do Pantanal (base-connection-prototype)\n- Initiative 20x20 → Cabeceiras do Pantanal (base-connection-prototype)\n- Idea Wild → The Giant Otter Project (base-connection-prototype)\n- WWF → Oncafari (base-connection-prototype)\n- Oncafari → Cabeceiras do Pantanal (base-connection-prototype)\n- Oncafari → SOS Pantanal (base-connection-prototype)\n- Oncafari → I am a Friend of Fauna Movement (base-connection-prototype)\n- Oncafari → Observatorio Rodovias Seguras Para Todos (base-connection-prototype)",
+      "computedAt": 1794941847461
     },
     "ab9876cf-93a4-480f-9967-865b7400b053": {
       "id": "ab9876cf-93a4-480f-9967-865b7400b053",
@@ -2542,7 +2636,7 @@
       "nodes": [],
       "edges": [],
       "text": "Graph: Thing (ab9876cf-93a4-480f-9967-865b7400b053)\nNodes (0 total):\n\nEdges (0 total):",
-      "computedAt": 1794941806302
+      "computedAt": 1794941847461
     },
     "6621b82a-eb25-4a79-a20d-e8d547587194": {
       "id": "6621b82a-eb25-4a79-a20d-e8d547587194",
@@ -2556,7 +2650,7 @@
       "nodes": [],
       "edges": [],
       "text": "Graph: Pantanal Stakeholders (6621b82a-eb25-4a79-a20d-e8d547587194)\nNodes (0 total):\n\nEdges (0 total):",
-      "computedAt": 1794941806302
+      "computedAt": 1794941847461
     },
     "95666f38-7974-451d-89d7-f46940b43c91": {
       "id": "95666f38-7974-451d-89d7-f46940b43c91",
@@ -2570,7 +2664,7 @@
       "nodes": [],
       "edges": [],
       "text": "Graph: Water For The Pantanal (95666f38-7974-451d-89d7-f46940b43c91)\nNodes (0 total):\n\nEdges (0 total):",
-      "computedAt": 1794941806302
+      "computedAt": 1794941847461
     },
     "6e670ec0-3bc3-46de-8026-5405b84be705": {
       "id": "6e670ec0-3bc3-46de-8026-5405b84be705",
@@ -2584,7 +2678,7 @@
       "nodes": [],
       "edges": [],
       "text": "Graph: Oncafari (6e670ec0-3bc3-46de-8026-5405b84be705)\nNodes (0 total):\n\nEdges (0 total):",
-      "computedAt": 1794941806302
+      "computedAt": 1794941847461
     }
   },
   "edgePrototypes": {
