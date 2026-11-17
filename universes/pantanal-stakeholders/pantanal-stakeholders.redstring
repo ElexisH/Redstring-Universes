@@ -250,7 +250,7 @@
   "metadata": {
     "version": "4.1.0",
     "created": "2026-11-17T18:38:04.182Z",
-    "modified": "2026-11-17T18:45:22.278Z",
+    "modified": "2026-11-17T18:46:06.428Z",
     "universeSlug": "pantanal-stakeholders",
     "title": "Pantanal Stakeholders",
     "description": "",
@@ -322,7 +322,7 @@
         "redstring:createdAt": "2026-11-17T18:38:02.902Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": false,
-          "redstring:lastViewed": "2026-11-17T18:45:22.278Z"
+          "redstring:lastViewed": "2026-11-17T18:46:06.427Z"
         },
         "redstring:abstractionChains": {},
         "redstring:agentConfig": null,
@@ -369,7 +369,7 @@
         "redstring:createdAt": "2026-11-17T18:38:31.034Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-11-17T18:45:22.278Z"
+          "redstring:lastViewed": "2026-11-17T18:46:06.427Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -414,7 +414,9 @@
         },
         "name": "Oncafari",
         "description": "",
-        "rdfs:seeAlso": [],
+        "rdfs:seeAlso": [
+          "https://en.wikipedia.org/wiki/M%C3%A1rio%20Haberfeld"
+        ],
         "rdfs:isDefinedBy": {
           "@id": "https://redstring.io"
         },
@@ -436,7 +438,7 @@
         "redstring:createdAt": "2026-11-17T18:40:37.986Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-11-17T18:45:22.278Z"
+          "redstring:lastViewed": "2026-11-17T18:46:06.427Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -445,7 +447,20 @@
           ]
         },
         "redstring:agentConfig": null,
-        "redstring:semanticMetadata": null,
+        "redstring:semanticMetadata": {
+          "linkConfirmations": {
+            "https://en.wikipedia.org/wiki/M%C3%A1rio%20Haberfeld": {
+              "state": "auto",
+              "by": "auto",
+              "at": "2026-11-17T18:45:54.410Z"
+            }
+          }
+        },
+        "skos:closeMatch": [
+          {
+            "@id": "https://en.wikipedia.org/wiki/M%C3%A1rio%20Haberfeld"
+          }
+        ],
         "skos:broader": [
           {
             "@id": "urn:redstring:id:base-thing-prototype"
@@ -488,7 +503,7 @@
         "redstring:createdAt": "2026-11-17T18:41:07.192Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-11-17T18:45:22.278Z"
+          "redstring:lastViewed": "2026-11-17T18:46:06.427Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -542,7 +557,7 @@
         "redstring:createdAt": "2026-11-17T18:41:32.952Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-11-17T18:45:22.278Z"
+          "redstring:lastViewed": "2026-11-17T18:46:06.427Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -596,7 +611,7 @@
         "redstring:createdAt": "2026-11-17T18:42:21.735Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-11-17T18:45:22.278Z"
+          "redstring:lastViewed": "2026-11-17T18:46:06.427Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -650,7 +665,7 @@
         "redstring:createdAt": "2026-11-17T18:42:47.101Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-11-17T18:45:22.278Z"
+          "redstring:lastViewed": "2026-11-17T18:46:06.427Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -702,7 +717,7 @@
         "redstring:createdAt": "2026-11-17T18:42:55.205Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-11-17T18:45:22.278Z"
+          "redstring:lastViewed": "2026-11-17T18:46:06.427Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -756,7 +771,7 @@
         "redstring:createdAt": "2026-11-17T18:43:36.318Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-11-17T18:45:22.278Z"
+          "redstring:lastViewed": "2026-11-17T18:46:06.427Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -810,7 +825,7 @@
         "redstring:createdAt": "2026-11-17T18:44:01.451Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-11-17T18:45:22.278Z"
+          "redstring:lastViewed": "2026-11-17T18:46:06.427Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -858,13 +873,15 @@
         "redstring:visualProperties": {
           "redstring:cognitiveColor": "#8B0000"
         },
-        "redstring:definitionGraphIds": [],
+        "redstring:definitionGraphIds": [
+          "95666f38-7974-451d-89d7-f46940b43c91"
+        ],
         "redstring:typeNodeId": "base-thing-prototype",
         "redstring:citations": [],
         "redstring:createdAt": "2026-11-17T18:44:20.867Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-11-17T18:45:22.278Z"
+          "redstring:lastViewed": "2026-11-17T18:46:06.427Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -918,7 +935,7 @@
         "redstring:createdAt": "2026-11-17T18:44:59.084Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-11-17T18:45:22.278Z"
+          "redstring:lastViewed": "2026-11-17T18:46:06.427Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -966,10 +983,10 @@
         "redstring:directed": false,
         "redstring:color": "#8B0000",
         "redstring:panOffset": {
-          "x": -11099.60664365853,
-          "y": -10934.16342824164
+          "x": -11074.01473385481,
+          "y": -10913.827456035046
         },
-        "redstring:zoomLevel": 0.22894622493588945,
+        "redstring:zoomLevel": 0.22990718249800557,
         "redstring:instances": {
           "48e267b2-5d11-423b-9da8-7ba2eee3868c": {
             "@type": "redstring:Instance",
@@ -1547,6 +1564,30 @@
           "redstring:activeInContext": false
         },
         "redstring:edges": {}
+      },
+      "95666f38-7974-451d-89d7-f46940b43c91": {
+        "@type": "redstring:SpatialGraph",
+        "@id": "urn:uuid:95666f38-7974-451d-89d7-f46940b43c91",
+        "rdfs:label": "Water For The Pantanal",
+        "rdfs:comment": "",
+        "redstring:definingNodeIds": [
+          "ae4f792b-2f3a-4442-b0ef-6499d1ba50d1"
+        ],
+        "redstring:edgeIds": [],
+        "redstring:directed": true,
+        "redstring:color": "#8B0000",
+        "redstring:panOffset": {
+          "x": -49630.5,
+          "y": -49630.5
+        },
+        "redstring:zoomLevel": 1,
+        "redstring:instances": {},
+        "redstring:groups": {},
+        "redstring:visualProperties": {
+          "redstring:expanded": false,
+          "redstring:activeInContext": false
+        },
+        "redstring:edges": {}
       }
     }
   },
@@ -1568,13 +1609,19 @@
       "4c9db05f-c2b3-4522-a84b-0964677faf80"
     ],
     "redstring:activeGraphId": "4c9db05f-c2b3-4522-a84b-0964677faf80",
-    "redstring:activeDefinitionNodeId": "f45cc5d8-ef66-46f5-8c87-06f960630c0b",
+    "redstring:activeDefinitionNodeId": "ae4f792b-2f3a-4442-b0ef-6499d1ba50d1",
     "redstring:expandedGraphIds": [
       "4c9db05f-c2b3-4522-a84b-0964677faf80"
     ],
     "redstring:rightPanelTabs": [
       {
         "type": "home",
+        "isActive": false
+      },
+      {
+        "type": "node",
+        "nodeId": "65fc5420-1743-4689-883b-bccb159f2a3e",
+        "title": "Oncafari",
         "isActive": true
       }
     ],
@@ -1662,7 +1709,7 @@
           "x": -349.6399318547683,
           "y": -1015.6966130403207
         },
-        "computedAt": 1794941122278,
+        "computedAt": 1794941166427,
         "truncated": false
       }
     },
@@ -1673,7 +1720,7 @@
         "edgeCount": 0,
         "boundingBox": null,
         "centroid": null,
-        "computedAt": 1794941122278,
+        "computedAt": 1794941166427,
         "truncated": false
       }
     },
@@ -1684,7 +1731,18 @@
         "edgeCount": 0,
         "boundingBox": null,
         "centroid": null,
-        "computedAt": 1794941122278,
+        "computedAt": 1794941166427,
+        "truncated": false
+      }
+    },
+    "95666f38-7974-451d-89d7-f46940b43c91": {
+      "nodes": {},
+      "metadata": {
+        "nodeCount": 0,
+        "edgeCount": 0,
+        "boundingBox": null,
+        "centroid": null,
+        "computedAt": 1794941166427,
         "truncated": false
       }
     }
@@ -1832,7 +1890,7 @@
         }
       ],
       "text": "Graph: Pantanal Stakeholders (4c9db05f-c2b3-4522-a84b-0964677faf80)\nNodes (8 total):\n- Oncafari [48e267b2-5d11-423b-9da8-7ba2eee3868c]\n- Instituto Arara Azul [81b6dedd-1930-42fc-b524-df5b00e2fa90]\n- SOS Pantanal [ed5e7b7b-d78f-47f9-a11d-ceee216748c6]\n- Cabeceiras do Pantanal [79d419b3-d14c-4a2c-b8dc-d8203f2f293c]\n- I am a Friend of Fauna Movement [9ba9e148-6aaa-4233-b03c-23404c06e7e6]\n- Adopt My Nest Project [28eafdd9-f801-4513-8261-1f8afbad1971]\n- Water For The Pantanal [70c6b490-9611-4fa6-871c-b6ecf4417ae0]\n- Observatorio Rodovias Seguras Para Todos [736dcaa2-d784-459d-8401-51a1b3cee242]\n\nEdges (11 total):\n- Instituto Arara Azul → Oncafari (base-connection-prototype)\n- SOS Pantanal → Oncafari (base-connection-prototype)\n- Oncafari → Cabeceiras do Pantanal (base-connection-prototype)\n- Cabeceiras do Pantanal → SOS Pantanal (base-connection-prototype)\n- I am a Friend of Fauna Movement → SOS Pantanal (base-connection-prototype)\n- I am a Friend of Fauna Movement → Oncafari (base-connection-prototype)\n- Adopt My Nest Project → Instituto Arara Azul (base-connection-prototype)\n- Water For The Pantanal → Instituto Arara Azul (base-connection-prototype)\n- Observatorio Rodovias Seguras Para Todos → SOS Pantanal (base-connection-prototype)\n- Observatorio Rodovias Seguras Para Todos → Oncafari (base-connection-prototype)\n- Water For The Pantanal → SOS Pantanal (base-connection-prototype)",
-      "computedAt": 1794941122278
+      "computedAt": 1794941166427
     },
     "ab9876cf-93a4-480f-9967-865b7400b053": {
       "id": "ab9876cf-93a4-480f-9967-865b7400b053",
@@ -1846,7 +1904,7 @@
       "nodes": [],
       "edges": [],
       "text": "Graph: Thing (ab9876cf-93a4-480f-9967-865b7400b053)\nNodes (0 total):\n\nEdges (0 total):",
-      "computedAt": 1794941122278
+      "computedAt": 1794941166427
     },
     "6621b82a-eb25-4a79-a20d-e8d547587194": {
       "id": "6621b82a-eb25-4a79-a20d-e8d547587194",
@@ -1860,7 +1918,21 @@
       "nodes": [],
       "edges": [],
       "text": "Graph: Pantanal Stakeholders (6621b82a-eb25-4a79-a20d-e8d547587194)\nNodes (0 total):\n\nEdges (0 total):",
-      "computedAt": 1794941122278
+      "computedAt": 1794941166427
+    },
+    "95666f38-7974-451d-89d7-f46940b43c91": {
+      "id": "95666f38-7974-451d-89d7-f46940b43c91",
+      "name": "Water For The Pantanal",
+      "description": "",
+      "nodeCount": 0,
+      "edgeCount": 0,
+      "density": 0,
+      "quality": "empty",
+      "score": 0,
+      "nodes": [],
+      "edges": [],
+      "text": "Graph: Water For The Pantanal (95666f38-7974-451d-89d7-f46940b43c91)\nNodes (0 total):\n\nEdges (0 total):",
+      "computedAt": 1794941166427
     }
   },
   "edgePrototypes": {
