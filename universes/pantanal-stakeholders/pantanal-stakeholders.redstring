@@ -250,7 +250,7 @@
   "metadata": {
     "version": "4.1.0",
     "created": "2026-11-17T18:38:04.182Z",
-    "modified": "2026-11-17T18:38:49.189Z",
+    "modified": "2026-11-17T18:39:22.250Z",
     "universeSlug": "pantanal-stakeholders",
     "title": "Pantanal Stakeholders",
     "description": "",
@@ -315,12 +315,14 @@
         "redstring:visualProperties": {
           "redstring:cognitiveColor": "#8B0000"
         },
-        "redstring:definitionGraphIds": [],
+        "redstring:definitionGraphIds": [
+          "ab9876cf-93a4-480f-9967-865b7400b053"
+        ],
         "redstring:citations": [],
         "redstring:createdAt": "2026-11-17T18:38:02.902Z",
         "redstring:cognitiveProperties": {
-          "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-11-17T18:38:49.189Z"
+          "redstring:bookmarked": false,
+          "redstring:lastViewed": "2026-11-17T18:39:22.250Z"
         },
         "redstring:abstractionChains": {},
         "redstring:agentConfig": null,
@@ -366,7 +368,7 @@
         "redstring:createdAt": "2026-11-17T18:38:31.034Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-11-17T18:38:49.189Z"
+          "redstring:lastViewed": "2026-11-17T18:39:22.250Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -415,10 +417,10 @@
         "redstring:directed": false,
         "redstring:color": "#8B0000",
         "redstring:panOffset": {
-          "x": -28999.409393695045,
-          "y": -29170.322203923093
+          "x": -22102.820986317864,
+          "y": -22310.37010274118
         },
-        "redstring:zoomLevel": 0.5957195055696363,
+        "redstring:zoomLevel": 0.4574851723489116,
         "redstring:instances": {
           "3f370641-f177-4e00-a170-b011418236f7": {
             "@type": "redstring:Instance",
@@ -448,6 +450,30 @@
           "redstring:activeInContext": true
         },
         "redstring:edges": {}
+      },
+      "ab9876cf-93a4-480f-9967-865b7400b053": {
+        "@type": "redstring:SpatialGraph",
+        "@id": "urn:uuid:ab9876cf-93a4-480f-9967-865b7400b053",
+        "rdfs:label": "Thing",
+        "rdfs:comment": "",
+        "redstring:definingNodeIds": [
+          "base-thing-prototype"
+        ],
+        "redstring:edgeIds": [],
+        "redstring:directed": true,
+        "redstring:color": "#8B0000",
+        "redstring:panOffset": {
+          "x": -49265,
+          "y": -49538.5
+        },
+        "redstring:zoomLevel": 1,
+        "redstring:instances": {},
+        "redstring:groups": {},
+        "redstring:visualProperties": {
+          "redstring:expanded": true,
+          "redstring:activeInContext": false
+        },
+        "redstring:edges": {}
       }
     }
   },
@@ -466,12 +492,14 @@
   "userInterface": {
     "@type": "redstring:UserInterfaceState",
     "redstring:openGraphIds": [
-      "4c9db05f-c2b3-4522-a84b-0964677faf80"
+      "4c9db05f-c2b3-4522-a84b-0964677faf80",
+      "ab9876cf-93a4-480f-9967-865b7400b053"
     ],
     "redstring:activeGraphId": "4c9db05f-c2b3-4522-a84b-0964677faf80",
     "redstring:activeDefinitionNodeId": "f45cc5d8-ef66-46f5-8c87-06f960630c0b",
     "redstring:expandedGraphIds": [
-      "4c9db05f-c2b3-4522-a84b-0964677faf80"
+      "4c9db05f-c2b3-4522-a84b-0964677faf80",
+      "ab9876cf-93a4-480f-9967-865b7400b053"
     ],
     "redstring:rightPanelTabs": [
       {
@@ -480,7 +508,6 @@
       }
     ],
     "redstring:savedNodeIds": [
-      "base-thing-prototype",
       "f45cc5d8-ef66-46f5-8c87-06f960630c0b"
     ],
     "redstring:savedGraphIds": [],
@@ -512,7 +539,18 @@
           "x": -391.23746674058054,
           "y": -412.70000000001164
         },
-        "computedAt": 1794940729189,
+        "computedAt": 1794940762250,
+        "truncated": false
+      }
+    },
+    "ab9876cf-93a4-480f-9967-865b7400b053": {
+      "nodes": {},
+      "metadata": {
+        "nodeCount": 0,
+        "edgeCount": 0,
+        "boundingBox": null,
+        "centroid": null,
+        "computedAt": 1794940762250,
         "truncated": false
       }
     }
@@ -536,7 +574,21 @@
       ],
       "edges": [],
       "text": "Graph: Pantanal Stakeholders (4c9db05f-c2b3-4522-a84b-0964677faf80)\nNodes (1 total):\n- Pantanal Stakeholders [3f370641-f177-4e00-a170-b011418236f7]\n\nEdges (0 total):",
-      "computedAt": 1794940729189
+      "computedAt": 1794940762250
+    },
+    "ab9876cf-93a4-480f-9967-865b7400b053": {
+      "id": "ab9876cf-93a4-480f-9967-865b7400b053",
+      "name": "Thing",
+      "description": "",
+      "nodeCount": 0,
+      "edgeCount": 0,
+      "density": 0,
+      "quality": "empty",
+      "score": 0,
+      "nodes": [],
+      "edges": [],
+      "text": "Graph: Thing (ab9876cf-93a4-480f-9967-865b7400b053)\nNodes (0 total):\n\nEdges (0 total):",
+      "computedAt": 1794940762250
     }
   },
   "edgePrototypes": {
