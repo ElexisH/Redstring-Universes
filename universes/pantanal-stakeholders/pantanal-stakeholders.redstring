@@ -250,7 +250,7 @@
   "metadata": {
     "version": "4.1.0",
     "created": "2026-11-17T18:38:04.182Z",
-    "modified": "2026-11-17T18:41:24.740Z",
+    "modified": "2026-11-17T18:41:56.781Z",
     "universeSlug": "pantanal-stakeholders",
     "title": "Pantanal Stakeholders",
     "description": "",
@@ -322,7 +322,7 @@
         "redstring:createdAt": "2026-11-17T18:38:02.902Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": false,
-          "redstring:lastViewed": "2026-11-17T18:41:24.739Z"
+          "redstring:lastViewed": "2026-11-17T18:41:56.779Z"
         },
         "redstring:abstractionChains": {},
         "redstring:agentConfig": null,
@@ -369,7 +369,7 @@
         "redstring:createdAt": "2026-11-17T18:38:31.034Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-11-17T18:41:24.739Z"
+          "redstring:lastViewed": "2026-11-17T18:41:56.779Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -436,7 +436,7 @@
         "redstring:createdAt": "2026-11-17T18:40:37.986Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-11-17T18:41:24.739Z"
+          "redstring:lastViewed": "2026-11-17T18:41:56.779Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -488,11 +488,65 @@
         "redstring:createdAt": "2026-11-17T18:41:07.192Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-11-17T18:41:24.739Z"
+          "redstring:lastViewed": "2026-11-17T18:41:56.779Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
             "e632bf93-9f5e-482e-8c44-97ad2e0f6db6",
+            "base-thing-prototype"
+          ]
+        },
+        "redstring:agentConfig": null,
+        "redstring:semanticMetadata": null,
+        "skos:broader": [
+          {
+            "@id": "urn:redstring:id:base-thing-prototype"
+          }
+        ]
+      },
+      "fd89a9ac-90b2-4c6a-8449-a37abc1695a6": {
+        "@type": [
+          "redstring:Prototype",
+          "rdfs:Class",
+          "schema:Thing",
+          "skos:Concept"
+        ],
+        "@id": "urn:uuid:fd89a9ac-90b2-4c6a-8449-a37abc1695a6",
+        "rdfs:label": "Instituto Arara Azul",
+        "rdfs:comment": "",
+        "skos:prefLabel": "Instituto Arara Azul",
+        "skos:inScheme": {
+          "@id": "urn:redstring:scheme"
+        },
+        "name": "Instituto Arara Azul",
+        "description": "",
+        "rdfs:seeAlso": [],
+        "rdfs:isDefinedBy": {
+          "@id": "https://redstring.io"
+        },
+        "rdfs:subClassOf": {
+          "@id": "urn:redstring:id:base-thing-prototype"
+        },
+        "owl:equivalentClass": [],
+        "redstring:spatialContext": {
+          "redstring:xCoordinate": 0,
+          "redstring:yCoordinate": 0,
+          "redstring:spatialScale": 1
+        },
+        "redstring:visualProperties": {
+          "redstring:cognitiveColor": "#8B0000"
+        },
+        "redstring:definitionGraphIds": [],
+        "redstring:typeNodeId": "base-thing-prototype",
+        "redstring:citations": [],
+        "redstring:createdAt": "2026-11-17T18:41:32.952Z",
+        "redstring:cognitiveProperties": {
+          "redstring:bookmarked": true,
+          "redstring:lastViewed": "2026-11-17T18:41:56.779Z"
+        },
+        "redstring:abstractionChains": {
+          "Generalization Axis": [
+            "fd89a9ac-90b2-4c6a-8449-a37abc1695a6",
             "base-thing-prototype"
           ]
         },
@@ -521,37 +575,16 @@
           "f45cc5d8-ef66-46f5-8c87-06f960630c0b"
         ],
         "redstring:edgeIds": [
-          "be4fbee0-9042-4a41-b22f-570c469b1679"
+          "2b729c35-2c96-4093-8caf-7b0dc5c4d7e5"
         ],
         "redstring:directed": false,
         "redstring:color": "#8B0000",
         "redstring:panOffset": {
-          "x": -18076.271903628,
-          "y": -18250.79229399575
+          "x": -11927.869304963178,
+          "y": -11793.836745105422
         },
-        "redstring:zoomLevel": 0.37677849860772367,
+        "redstring:zoomLevel": 0.24562082140333505,
         "redstring:instances": {
-          "3f370641-f177-4e00-a170-b011418236f7": {
-            "@type": "redstring:Instance",
-            "@id": "urn:uuid:3f370641-f177-4e00-a170-b011418236f7",
-            "rdf:type": {
-              "@id": "urn:uuid:f45cc5d8-ef66-46f5-8c87-06f960630c0b"
-            },
-            "rdfs:label": null,
-            "rdfs:comment": null,
-            "redstring:containedIn": {
-              "@id": "urn:uuid:4c9db05f-c2b3-4522-a84b-0964677faf80"
-            },
-            "redstring:spatialContext": {
-              "redstring:xCoordinate": -391.23746674058054,
-              "redstring:yCoordinate": -412.70000000001164,
-              "redstring:spatialScale": 1
-            },
-            "redstring:visualProperties": {},
-            "redstring:prototypeId": "f45cc5d8-ef66-46f5-8c87-06f960630c0b",
-            "redstring:isGroupAnchor": false,
-            "redstring:anchorForGroupId": null
-          },
           "48e267b2-5d11-423b-9da8-7ba2eee3868c": {
             "@type": "redstring:Instance",
             "@id": "urn:uuid:48e267b2-5d11-423b-9da8-7ba2eee3868c",
@@ -572,6 +605,27 @@
             "redstring:prototypeId": "65fc5420-1743-4689-883b-bccb159f2a3e",
             "redstring:isGroupAnchor": false,
             "redstring:anchorForGroupId": null
+          },
+          "81b6dedd-1930-42fc-b524-df5b00e2fa90": {
+            "@type": "redstring:Instance",
+            "@id": "urn:uuid:81b6dedd-1930-42fc-b524-df5b00e2fa90",
+            "rdf:type": {
+              "@id": "urn:uuid:fd89a9ac-90b2-4c6a-8449-a37abc1695a6"
+            },
+            "rdfs:label": null,
+            "rdfs:comment": null,
+            "redstring:containedIn": {
+              "@id": "urn:uuid:4c9db05f-c2b3-4522-a84b-0964677faf80"
+            },
+            "redstring:spatialContext": {
+              "redstring:xCoordinate": 159.81119256274394,
+              "redstring:yCoordinate": -308.1575294821596,
+              "redstring:spatialScale": 1
+            },
+            "redstring:visualProperties": {},
+            "redstring:prototypeId": "fd89a9ac-90b2-4c6a-8449-a37abc1695a6",
+            "redstring:isGroupAnchor": false,
+            "redstring:anchorForGroupId": null
           }
         },
         "redstring:groups": {},
@@ -580,21 +634,43 @@
           "redstring:activeInContext": true
         },
         "redstring:edges": {
-          "be4fbee0-9042-4a41-b22f-570c469b1679": {
-            "id": "be4fbee0-9042-4a41-b22f-570c469b1679",
-            "sourceId": "48e267b2-5d11-423b-9da8-7ba2eee3868c",
-            "destinationId": "3f370641-f177-4e00-a170-b011418236f7",
+          "2b729c35-2c96-4093-8caf-7b0dc5c4d7e5": {
+            "id": "2b729c35-2c96-4093-8caf-7b0dc5c4d7e5",
+            "sourceId": "81b6dedd-1930-42fc-b524-df5b00e2fa90",
+            "destinationId": "48e267b2-5d11-423b-9da8-7ba2eee3868c",
             "typeNodeId": "base-connection-prototype",
-            "definitionNodeIds": [
-              "e632bf93-9f5e-482e-8c44-97ad2e0f6db6"
-            ],
             "directionality": {
               "arrowsToward": []
             },
-            "rdfStatements": null,
-            "sourcePrototypeId": "65fc5420-1743-4689-883b-bccb159f2a3e",
-            "destinationPrototypeId": "f45cc5d8-ef66-46f5-8c87-06f960630c0b",
-            "predicatePrototypeId": null
+            "rdfStatements": [
+              {
+                "@type": "Statement",
+                "subject": {
+                  "@id": "urn:uuid:fd89a9ac-90b2-4c6a-8449-a37abc1695a6"
+                },
+                "predicate": {
+                  "@id": "urn:redstring:id:base-connection-prototype"
+                },
+                "object": {
+                  "@id": "urn:uuid:65fc5420-1743-4689-883b-bccb159f2a3e"
+                }
+              },
+              {
+                "@type": "Statement",
+                "subject": {
+                  "@id": "urn:uuid:65fc5420-1743-4689-883b-bccb159f2a3e"
+                },
+                "predicate": {
+                  "@id": "urn:redstring:id:base-connection-prototype"
+                },
+                "object": {
+                  "@id": "urn:uuid:fd89a9ac-90b2-4c6a-8449-a37abc1695a6"
+                }
+              }
+            ],
+            "sourcePrototypeId": "fd89a9ac-90b2-4c6a-8449-a37abc1695a6",
+            "destinationPrototypeId": "65fc5420-1743-4689-883b-bccb159f2a3e",
+            "predicatePrototypeId": "base-connection-prototype"
           }
         }
       },
@@ -679,7 +755,8 @@
     "redstring:savedNodeIds": [
       "f45cc5d8-ef66-46f5-8c87-06f960630c0b",
       "65fc5420-1743-4689-883b-bccb159f2a3e",
-      "e632bf93-9f5e-482e-8c44-97ad2e0f6db6"
+      "e632bf93-9f5e-482e-8c44-97ad2e0f6db6",
+      "fd89a9ac-90b2-4c6a-8449-a37abc1695a6"
     ],
     "redstring:savedGraphIds": [],
     "redstring:showConnectionNames": true,
@@ -690,33 +767,33 @@
   "graphLayouts": {
     "4c9db05f-c2b3-4522-a84b-0964677faf80": {
       "nodes": {
-        "3f370641-f177-4e00-a170-b011418236f7": {
-          "x": -391.23746674058054,
-          "y": -412.70000000001164,
-          "scale": 1,
-          "prototypeId": "f45cc5d8-ef66-46f5-8c87-06f960630c0b"
-        },
         "48e267b2-5d11-423b-9da8-7ba2eee3868c": {
           "x": -207.25370391261822,
           "y": -1148.7846772688863,
           "scale": 1,
           "prototypeId": "65fc5420-1743-4689-883b-bccb159f2a3e"
+        },
+        "81b6dedd-1930-42fc-b524-df5b00e2fa90": {
+          "x": 159.81119256274394,
+          "y": -308.1575294821596,
+          "scale": 1,
+          "prototypeId": "fd89a9ac-90b2-4c6a-8449-a37abc1695a6"
         }
       },
       "metadata": {
         "nodeCount": 2,
         "edgeCount": 1,
         "boundingBox": {
-          "minX": -391.23746674058054,
+          "minX": -207.25370391261822,
           "minY": -1148.7846772688863,
-          "maxX": -207.25370391261822,
-          "maxY": -412.70000000001164
+          "maxX": 159.81119256274394,
+          "maxY": -308.1575294821596
         },
         "centroid": {
-          "x": -299.2455853265994,
-          "y": -780.742338634449
+          "x": -23.72125567493714,
+          "y": -728.471103375523
         },
-        "computedAt": 1794940884739,
+        "computedAt": 1794940916779,
         "truncated": false
       }
     },
@@ -727,7 +804,7 @@
         "edgeCount": 0,
         "boundingBox": null,
         "centroid": null,
-        "computedAt": 1794940884739,
+        "computedAt": 1794940916779,
         "truncated": false
       }
     },
@@ -738,7 +815,7 @@
         "edgeCount": 0,
         "boundingBox": null,
         "centroid": null,
-        "computedAt": 1794940884739,
+        "computedAt": 1794940916779,
         "truncated": false
       }
     }
@@ -755,28 +832,28 @@
       "score": 44,
       "nodes": [
         {
-          "id": "3f370641-f177-4e00-a170-b011418236f7",
-          "prototypeId": "f45cc5d8-ef66-46f5-8c87-06f960630c0b",
-          "name": "Pantanal Stakeholders"
-        },
-        {
           "id": "48e267b2-5d11-423b-9da8-7ba2eee3868c",
           "prototypeId": "65fc5420-1743-4689-883b-bccb159f2a3e",
           "name": "Oncafari"
+        },
+        {
+          "id": "81b6dedd-1930-42fc-b524-df5b00e2fa90",
+          "prototypeId": "fd89a9ac-90b2-4c6a-8449-a37abc1695a6",
+          "name": "Instituto Arara Azul"
         }
       ],
       "edges": [
         {
-          "id": "be4fbee0-9042-4a41-b22f-570c469b1679",
-          "from": "48e267b2-5d11-423b-9da8-7ba2eee3868c",
-          "to": "3f370641-f177-4e00-a170-b011418236f7",
+          "id": "2b729c35-2c96-4093-8caf-7b0dc5c4d7e5",
+          "from": "81b6dedd-1930-42fc-b524-df5b00e2fa90",
+          "to": "48e267b2-5d11-423b-9da8-7ba2eee3868c",
           "type": "base-connection-prototype",
-          "sourceLabel": "Oncafari",
-          "targetLabel": "Pantanal Stakeholders"
+          "sourceLabel": "Instituto Arara Azul",
+          "targetLabel": "Oncafari"
         }
       ],
-      "text": "Graph: Pantanal Stakeholders (4c9db05f-c2b3-4522-a84b-0964677faf80)\nNodes (2 total):\n- Pantanal Stakeholders [3f370641-f177-4e00-a170-b011418236f7]\n- Oncafari [48e267b2-5d11-423b-9da8-7ba2eee3868c]\n\nEdges (1 total):\n- Oncafari → Pantanal Stakeholders (base-connection-prototype)",
-      "computedAt": 1794940884739
+      "text": "Graph: Pantanal Stakeholders (4c9db05f-c2b3-4522-a84b-0964677faf80)\nNodes (2 total):\n- Oncafari [48e267b2-5d11-423b-9da8-7ba2eee3868c]\n- Instituto Arara Azul [81b6dedd-1930-42fc-b524-df5b00e2fa90]\n\nEdges (1 total):\n- Instituto Arara Azul → Oncafari (base-connection-prototype)",
+      "computedAt": 1794940916779
     },
     "ab9876cf-93a4-480f-9967-865b7400b053": {
       "id": "ab9876cf-93a4-480f-9967-865b7400b053",
@@ -790,7 +867,7 @@
       "nodes": [],
       "edges": [],
       "text": "Graph: Thing (ab9876cf-93a4-480f-9967-865b7400b053)\nNodes (0 total):\n\nEdges (0 total):",
-      "computedAt": 1794940884739
+      "computedAt": 1794940916779
     },
     "6621b82a-eb25-4a79-a20d-e8d547587194": {
       "id": "6621b82a-eb25-4a79-a20d-e8d547587194",
@@ -804,7 +881,7 @@
       "nodes": [],
       "edges": [],
       "text": "Graph: Pantanal Stakeholders (6621b82a-eb25-4a79-a20d-e8d547587194)\nNodes (0 total):\n\nEdges (0 total):",
-      "computedAt": 1794940884739
+      "computedAt": 1794940916779
     }
   },
   "edgePrototypes": {
