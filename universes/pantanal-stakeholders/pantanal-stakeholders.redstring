@@ -249,8 +249,8 @@
   "format": "redstring-v4.1.0",
   "metadata": {
     "version": "4.1.0",
-    "created": "2026-11-17T18:38:04.176Z",
-    "modified": "2026-11-17T18:38:16.183Z",
+    "created": "2026-11-17T18:38:04.182Z",
+    "modified": "2026-11-17T18:38:21.716Z",
     "universeSlug": "pantanal-stakeholders",
     "title": "New Thing",
     "description": "",
@@ -316,12 +316,11 @@
           "redstring:cognitiveColor": "#8B0000"
         },
         "redstring:definitionGraphIds": [],
-        "redstring:typeNodeId": null,
         "redstring:citations": [],
-        "redstring:createdAt": "2026-11-17T18:38:06.068Z",
+        "redstring:createdAt": "2026-11-17T18:38:02.902Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-11-17T18:38:16.182Z"
+          "redstring:lastViewed": "2026-11-17T18:38:21.716Z"
         },
         "redstring:abstractionChains": {},
         "redstring:agentConfig": null,
