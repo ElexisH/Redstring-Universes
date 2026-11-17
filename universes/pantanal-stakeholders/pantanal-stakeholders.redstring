@@ -250,7 +250,7 @@
   "metadata": {
     "version": "4.1.0",
     "created": "2026-11-17T18:38:04.182Z",
-    "modified": "2026-11-17T19:01:02.128Z",
+    "modified": "2026-11-17T19:01:03.352Z",
     "universeSlug": "pantanal-stakeholders",
     "title": "Pantanal Stakeholders",
     "description": "",
@@ -322,7 +322,7 @@
         "redstring:createdAt": "2026-11-17T18:38:02.902Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": false,
-          "redstring:lastViewed": "2026-11-17T19:01:02.126Z"
+          "redstring:lastViewed": "2026-11-17T19:01:03.351Z"
         },
         "redstring:abstractionChains": {},
         "redstring:agentConfig": null,
@@ -369,7 +369,7 @@
         "redstring:createdAt": "2026-11-17T18:38:31.034Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-11-17T19:01:02.126Z"
+          "redstring:lastViewed": "2026-11-17T19:01:03.351Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -440,7 +440,7 @@
         "redstring:createdAt": "2026-11-17T18:40:37.986Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-11-17T19:01:02.126Z"
+          "redstring:lastViewed": "2026-11-17T19:01:03.351Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -505,7 +505,7 @@
         "redstring:createdAt": "2026-11-17T18:41:07.192Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-11-17T19:01:02.126Z"
+          "redstring:lastViewed": "2026-11-17T19:01:03.351Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -559,7 +559,7 @@
         "redstring:createdAt": "2026-11-17T18:41:32.952Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-11-17T19:01:02.126Z"
+          "redstring:lastViewed": "2026-11-17T19:01:03.351Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -613,7 +613,7 @@
         "redstring:createdAt": "2026-11-17T18:42:21.735Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-11-17T19:01:02.126Z"
+          "redstring:lastViewed": "2026-11-17T19:01:03.351Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -669,7 +669,7 @@
         "redstring:createdAt": "2026-11-17T18:42:47.101Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-11-17T19:01:02.126Z"
+          "redstring:lastViewed": "2026-11-17T19:01:03.351Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -734,7 +734,7 @@
         "redstring:createdAt": "2026-11-17T18:42:55.205Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-11-17T19:01:02.126Z"
+          "redstring:lastViewed": "2026-11-17T19:01:03.351Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -788,7 +788,7 @@
         "redstring:createdAt": "2026-11-17T18:43:36.318Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-11-17T19:01:02.126Z"
+          "redstring:lastViewed": "2026-11-17T19:01:03.351Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -842,7 +842,7 @@
         "redstring:createdAt": "2026-11-17T18:44:01.451Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-11-17T19:01:02.126Z"
+          "redstring:lastViewed": "2026-11-17T19:01:03.351Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -900,7 +900,7 @@
         "redstring:createdAt": "2026-11-17T18:44:20.867Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-11-17T19:01:02.126Z"
+          "redstring:lastViewed": "2026-11-17T19:01:03.351Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -967,7 +967,7 @@
         "redstring:createdAt": "2026-11-17T18:44:59.084Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-11-17T19:01:02.126Z"
+          "redstring:lastViewed": "2026-11-17T19:01:03.351Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -1021,7 +1021,7 @@
         "redstring:createdAt": "2026-11-17T18:46:31.284Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-11-17T19:01:02.126Z"
+          "redstring:lastViewed": "2026-11-17T19:01:03.351Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -1077,7 +1077,7 @@
         "redstring:createdAt": "2026-11-17T18:47:19.400Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-11-17T19:01:02.126Z"
+          "redstring:lastViewed": "2026-11-17T19:01:03.351Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -1144,7 +1144,7 @@
         "redstring:createdAt": "2026-11-17T18:50:06.549Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-11-17T19:01:02.126Z"
+          "redstring:lastViewed": "2026-11-17T19:01:03.351Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -1198,7 +1198,7 @@
         "redstring:createdAt": "2026-11-17T18:50:31.999Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-11-17T19:01:02.126Z"
+          "redstring:lastViewed": "2026-11-17T19:01:03.351Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -1252,7 +1252,7 @@
         "redstring:createdAt": "2026-11-17T18:50:50.333Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-11-17T19:01:02.126Z"
+          "redstring:lastViewed": "2026-11-17T19:01:03.351Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -1304,7 +1304,7 @@
         "redstring:createdAt": "2026-11-17T18:55:09.069Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-11-17T19:01:02.126Z"
+          "redstring:lastViewed": "2026-11-17T19:01:03.351Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -1358,7 +1358,7 @@
         "redstring:createdAt": "2026-11-17T18:57:28.641Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-11-17T19:01:02.126Z"
+          "redstring:lastViewed": "2026-11-17T19:01:03.351Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -1412,7 +1412,7 @@
         "redstring:createdAt": "2026-11-17T18:58:26.241Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-11-17T19:01:02.126Z"
+          "redstring:lastViewed": "2026-11-17T19:01:03.351Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -1466,7 +1466,7 @@
         "redstring:createdAt": "2026-11-17T18:58:33.174Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-11-17T19:01:02.126Z"
+          "redstring:lastViewed": "2026-11-17T19:01:03.351Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -1520,7 +1520,7 @@
         "redstring:createdAt": "2026-11-17T18:59:08.908Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-11-17T19:01:02.126Z"
+          "redstring:lastViewed": "2026-11-17T19:01:03.351Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -1574,7 +1574,7 @@
         "redstring:createdAt": "2026-11-17T18:59:30.007Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-11-17T19:01:02.126Z"
+          "redstring:lastViewed": "2026-11-17T19:01:03.351Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -1628,7 +1628,7 @@
         "redstring:createdAt": "2026-11-17T19:00:01.658Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-11-17T19:01:02.126Z"
+          "redstring:lastViewed": "2026-11-17T19:01:03.351Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -1682,7 +1682,7 @@
         "redstring:createdAt": "2026-11-17T19:00:13.158Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-11-17T19:01:02.126Z"
+          "redstring:lastViewed": "2026-11-17T19:01:03.351Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -1736,7 +1736,7 @@
         "redstring:createdAt": "2026-11-17T19:00:27.241Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-11-17T19:01:02.126Z"
+          "redstring:lastViewed": "2026-11-17T19:01:03.351Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -1790,7 +1790,7 @@
         "redstring:createdAt": "2026-11-17T19:00:48.825Z",
         "redstring:cognitiveProperties": {
           "redstring:bookmarked": true,
-          "redstring:lastViewed": "2026-11-17T19:01:02.126Z"
+          "redstring:lastViewed": "2026-11-17T19:01:03.351Z"
         },
         "redstring:abstractionChains": {
           "Generalization Axis": [
@@ -3445,7 +3445,7 @@
           "x": 355.7538694874751,
           "y": -0.5016985538043498
         },
-        "computedAt": 1794942062126,
+        "computedAt": 1794942063351,
         "truncated": false
       }
     },
@@ -3456,7 +3456,7 @@
         "edgeCount": 0,
         "boundingBox": null,
         "centroid": null,
-        "computedAt": 1794942062126,
+        "computedAt": 1794942063351,
         "truncated": false
       }
     },
@@ -3467,7 +3467,7 @@
         "edgeCount": 0,
         "boundingBox": null,
         "centroid": null,
-        "computedAt": 1794942062126,
+        "computedAt": 1794942063351,
         "truncated": false
       }
     },
@@ -3478,7 +3478,7 @@
         "edgeCount": 0,
         "boundingBox": null,
         "centroid": null,
-        "computedAt": 1794942062126,
+        "computedAt": 1794942063351,
         "truncated": false
       }
     },
@@ -3489,7 +3489,7 @@
         "edgeCount": 0,
         "boundingBox": null,
         "centroid": null,
-        "computedAt": 1794942062126,
+        "computedAt": 1794942063351,
         "truncated": false
       }
     }
@@ -3806,7 +3806,7 @@
         }
       ],
       "text": "Graph: Pantanal Stakeholders (4c9db05f-c2b3-4522-a84b-0964677faf80)\nNodes (21 total):\n- Instituto Arara Azul [81b6dedd-1930-42fc-b524-df5b00e2fa90]\n- SOS Pantanal [ed5e7b7b-d78f-47f9-a11d-ceee216748c6]\n- Cabeceiras do Pantanal [79d419b3-d14c-4a2c-b8dc-d8203f2f293c]\n- I am a Friend of Fauna Movement [9ba9e148-6aaa-4233-b03c-23404c06e7e6]\n- Adopt My Nest Project [28eafdd9-f801-4513-8261-1f8afbad1971]\n- Water For The Pantanal [70c6b490-9611-4fa6-871c-b6ecf4417ae0]\n- Observatorio Rodovias Seguras Para Todos [736dcaa2-d784-459d-8401-51a1b3cee242]\n- Initiative 20x20 [13b09e58-6910-4828-b5c4-e6a417f7b39b]\n- Idea Wild [c5c122a5-209d-460a-b9e4-f1c669526d60]\n- The Giant Otter Project [43708c00-db54-4f2b-9d05-f6019de44869]\n- WWF [5882f4d8-1b84-4af9-ab02-2be60c6ff852]\n- Oncafari [dc725af6-f0d8-4408-8921-736e124704c7]\n- Smithsonian [c0c2fd26-33c9-4f8f-84d0-42325c7affe1]\n- Sustainable Landscapes in Pantanal [c673ea82-01e2-4f4a-bbe0-dd17b2694ce7]\n- IPE [d8b1870a-518f-47a6-a645-460f005db149]\n- National Intiative for the Anta [7ead1989-3eae-4cc7-afae-f6c33ec1da5a]\n- Canastra Armadillo Project [4fd0fb77-66cc-4ed5-8ef8-b9fd70d1eb3a]\n- Connecta Project [0ce5779c-f1a7-43bc-b491-1f1b8e6530af]\n- Jaguar ID Project [b4df5efd-3391-4eb2-998b-67e898e2d0d2]\n- INCAB [a146f041-0228-4599-9f43-8eb075a25a7e]\n- Effects of Fire on Bird Communities [839b770d-555a-4d79-8d24-3920ace5d1b8]\n\nEdges (24 total):\n- Cabeceiras do Pantanal → SOS Pantanal (base-connection-prototype)\n- I am a Friend of Fauna Movement → SOS Pantanal (base-connection-prototype)\n- Adopt My Nest Project → Instituto Arara Azul (base-connection-prototype)\n- Water For The Pantanal → Instituto Arara Azul (base-connection-prototype)\n- Observatorio Rodovias Seguras Para Todos → SOS Pantanal (base-connection-prototype)\n- Water For The Pantanal → SOS Pantanal (base-connection-prototype)\n- Cabeceiras do Pantanal → Instituto Arara Azul (base-connection-prototype)\n- Observatorio Rodovias Seguras Para Todos → Cabeceiras do Pantanal (base-connection-prototype)\n- Initiative 20x20 → Cabeceiras do Pantanal (base-connection-prototype)\n- Idea Wild → The Giant Otter Project (base-connection-prototype)\n- WWF → Oncafari (base-connection-prototype)\n- Oncafari → Cabeceiras do Pantanal (base-connection-prototype)\n- Oncafari → SOS Pantanal (base-connection-prototype)\n- Oncafari → I am a Friend of Fauna Movement (base-connection-prototype)\n- Oncafari → Observatorio Rodovias Seguras Para Todos (base-connection-prototype)\n- Oncafari → Smithsonian (base-connection-prototype)\n- Smithsonian → Sustainable Landscapes in Pantanal (base-connection-prototype)\n- IPE → Sustainable Landscapes in Pantanal (base-connection-prototype)\n- National Intiative for the Anta → IPE (base-connection-prototype)\n- IPE → Canastra Armadillo Project (base-connection-prototype)\n- Connecta Project → Idea Wild (base-connection-prototype)\n- Idea Wild → Jaguar ID Project (base-connection-prototype)\n- INCAB → Idea Wild (base-connection-prototype)\n- Effects of Fire on Bird Communities → Idea Wild (base-connection-prototype)",
-      "computedAt": 1794942062126
+      "computedAt": 1794942063351
     },
     "ab9876cf-93a4-480f-9967-865b7400b053": {
       "id": "ab9876cf-93a4-480f-9967-865b7400b053",
@@ -3820,7 +3820,7 @@
       "nodes": [],
       "edges": [],
       "text": "Graph: Thing (ab9876cf-93a4-480f-9967-865b7400b053)\nNodes (0 total):\n\nEdges (0 total):",
-      "computedAt": 1794942062126
+      "computedAt": 1794942063351
     },
     "6621b82a-eb25-4a79-a20d-e8d547587194": {
       "id": "6621b82a-eb25-4a79-a20d-e8d547587194",
@@ -3834,7 +3834,7 @@
       "nodes": [],
       "edges": [],
       "text": "Graph: Pantanal Stakeholders (6621b82a-eb25-4a79-a20d-e8d547587194)\nNodes (0 total):\n\nEdges (0 total):",
-      "computedAt": 1794942062126
+      "computedAt": 1794942063351
     },
     "95666f38-7974-451d-89d7-f46940b43c91": {
       "id": "95666f38-7974-451d-89d7-f46940b43c91",
@@ -3848,7 +3848,7 @@
       "nodes": [],
       "edges": [],
       "text": "Graph: Water For The Pantanal (95666f38-7974-451d-89d7-f46940b43c91)\nNodes (0 total):\n\nEdges (0 total):",
-      "computedAt": 1794942062126
+      "computedAt": 1794942063351
     },
     "6e670ec0-3bc3-46de-8026-5405b84be705": {
       "id": "6e670ec0-3bc3-46de-8026-5405b84be705",
@@ -3862,7 +3862,7 @@
       "nodes": [],
       "edges": [],
       "text": "Graph: Oncafari (6e670ec0-3bc3-46de-8026-5405b84be705)\nNodes (0 total):\n\nEdges (0 total):",
-      "computedAt": 1794942062126
+      "computedAt": 1794942063351
     }
   },
   "edgePrototypes": {
